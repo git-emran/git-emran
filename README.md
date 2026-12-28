@@ -19,7 +19,8 @@ I love Programming and Design. I enjoy the whole process of creating and debuggi
 [Slides.nvim](https://github.com/git-emran/slides.nvim) - A Slideshow Presentation inside Neovim. Inside any Markdown file, with the command `:Slides` a new tab gets created that is ready for Presentation. Navigate your slides with `n` - Next Slide, `p` - Prev Slide, `f` - First Slide, `l` - Last Slide. Its a fun little plugin that I use on a regular basis. I am working on it actively.
 
 ### UI Man - UI Library
-[UI Man]() - An Open-source UI library that is easy to implement onto your React project. You own the code. Live link coming soon.
+
+[UI Man](https://github.com/git-emran/uiman) - An open-source React UI component library and code distribution platform where you own the code. Built with **React 19**, **TypeScript**, **Tailwind CSS v4**, **CVA**, and **Lucide React**, it ships with **61 components** across 5 categories (**Data Display**, **Form**, **Overlay**, **Layout**, and **Navigation**)—spanning core primitives (`card`, `dialog`, `data-table`, `chart`, `sidebar`, `command`) as well as AI/chat and developer-focused components (`bubble`, `message`, `message-scroller`, `attachment`, `trace`, `questionnaire`, `marker`, `code-block`). It includes a built-in CLI (`npx uiman init`, `npx uiman add <component-name>`) backed by an automated component registry, plus an interactive docs and showcase site with live previews, variant examples, API prop references, and one-click copy-paste source code. Live link coming soon.
 
 ## ⚡️ Where to Find Me
 
